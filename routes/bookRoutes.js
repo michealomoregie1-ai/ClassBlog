@@ -1,6 +1,6 @@
 import e from "express";
 import authorization from "../middlewares/authorization.js"
-import BorrowRecord from "../models/BorrowRecord.js";
+import BorrowRecord from "../models/borrowRecord.js";
 import { addBook, getBooks, getOneBook, putOneBook, delBook, postBook, postOneBook } from "../controllers/bookController.js";
 
 
